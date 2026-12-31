@@ -20,21 +20,21 @@
 
 <table class="project-grid" width="100%">
   <tr>
-    <td width="33%" align="center" valign="top">
+    <td width="280" align="center" valign="top">
       <a href="https://github.com/minzai0116/fcoach"><img src="assets/project-fcoach.svg" width="64" alt="FCOACH 서비스 로고"></a><br>
       <strong><a href="https://github.com/minzai0116/fcoach">FCOACH</a></strong>
       <p>FC 온라인 경기 분석·대화형 코칭</p>
       <strong>개인 개발·운영 중</strong><br>
       <sub>기획 · 데이터 가공 · API·웹</sub>
     </td>
-    <td width="33%" align="center" valign="top">
+    <td width="280" align="center" valign="top">
       <a href="https://github.com/minzai0116/Sound_of_Heart"><img src="assets/project-sound.png" width="64" alt="Sound_of_Heart 서비스 로고"></a><br>
       <strong><a href="https://github.com/minzai0116/Sound_of_Heart">Sound_of_<wbr>Heart</a></strong>
       <p>상담 챗봇·커뮤니티</p>
       <strong>팀 최우수상</strong><br>
       <sub>PM · 상담 흐름 · 화면 구현</sub>
     </td>
-    <td width="33%" align="center" valign="top">
+    <td width="280" align="center" valign="top">
       <a href="https://github.com/minzai0116/pro-recsys-finalproject-recsys-06"><img src="assets/project-rmse.svg" width="64" alt="RMSE · Ronaldo Market 텍스트 로고"></a><br>
       <strong><a href="https://github.com/minzai0116/pro-recsys-finalproject-recsys-06">RMSE</a></strong>
       <p>대화형 상품 추천</p>
