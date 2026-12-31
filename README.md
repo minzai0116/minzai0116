@@ -1,67 +1,65 @@
-<div align="center">
+<p align="center">
+  <img src="assets/profile-banner.svg" width="800" alt="제 깃허브에 오신 걸 환영합니다. 데이터에서 서비스까지, 직접 연결합니다.">
+</p>
 
-# 김민재
+<p align="center">
+  주니어 AI 엔지니어 김민재입니다.<br>
+  직접 운영하는 서비스와 팀 프로젝트, 학습 기록을 소개합니다.
+</p>
 
-추천 시스템과 데이터 기반 서비스 구현에 집중하고 있습니다.  
-사용자 행동 데이터를 분석해 문제를 정의하고, 추천/랭킹/챗봇 흐름을 실제 서비스로 연결해왔습니다.  
-데이터 수집, 모델링, API, 웹, 배포를 하나의 제품 흐름으로 구현하는 경험을 쌓고 있습니다.
+<p align="center">
+  <a href="https://minzai0116.github.io/resume-portfolio/portfolio/">포트폴리오</a> ·
+  <a href="https://minzai0116.github.io/resume-portfolio/resume/">이력서</a>
+</p>
 
-</div>
+<p align="center">
+  abcda2@naver.com
+</p>
 
----
+## 주요 프로젝트
 
-## 대표 프로젝트
-
-추천 시스템, 데이터 기반 서비스, LLM 챗봇 경험을 가장 잘 보여주는 프로젝트입니다.
-
-### fcoach
-
-- **역할 / 성격**: 개인 프로젝트, 데이터 기반 코칭 서비스
-- **무엇을 만들었나**: FC Online 경기 데이터를 분석해 플레이 문제를 진단하고, 액션 제안과 효과 검증까지 연결한 데이터 기반 코칭 서비스
-- **핵심 기술**: `Next.js`, `FastAPI`, `SQLite`, `Nexon Open API`, `FC Online DataCenter`
-- **구현 / 성과**: 데이터 수집 -> KPI 계산 -> 분석 API -> 웹 화면 -> Vercel 배포까지 직접 구현
-- **링크**: [GitHub](https://github.com/minzai0116/fcoach) · [서비스](https://fcoach.fun)
-
-### RMSE: Ronaldo Market Search Engine
-
-- **역할 / 성격**: 네이버 커넥트재단 부스트캠프 AI Tech 8기 최종 프로젝트
-- **무엇을 만들었나**: 자연어 요청을 검색과 추천이 가능한 형태로 해석해 전자제품을 추천하는 대화형 추천 시스템
-- **핵심 기술**: `Retrieval`, `Reranking`, `LLM`, `CatBoost`, `PyTorch`, `FastAPI`, `PostgreSQL`, `Redis`
-- **구현 / 성과**: Electronics 리뷰 `9,263,526건`, 메타데이터 `193,396개` 기반 Retrieval + Reranking + LLM 추천 파이프라인 설계
-- **링크**: [GitHub](https://github.com/minzai0116/pro-recsys-finalproject-recsys-06) · [발표 영상](https://youtu.be/SAFLFog-qMg)
-
-### Movie Recommendation
-
-- **역할 / 성격**: 네이버 커넥트재단 부스트캠프 AI Tech 8기 추천 시스템 팀 프로젝트
-- **무엇을 만들었나**: MovieLens 기반 사용자 시청 이력과 메타데이터를 활용한 2-Stage 영화 추천 시스템
-- **핵심 기술**: `EASE`, `Multi-VAE`, `CatBoost Ranker`, `RecBole`, `Feature Engineering`
-- **구현 / 성과**: 후보 생성과 리랭킹을 분리한 추천 구조를 설계하고 `Valid Recall@10 0.2012`, `Public LB 0.1670` 달성
-- **링크**: [GitHub](https://github.com/minzai0116/pro-recsys-movierecommendation-recsys-06)
-
-### Sound_of_Heart
-
-- **역할 / 성격**: 팀 프로젝트, 상담형 LLM 챗봇과 커뮤니티 서비스
-- **무엇을 만들었나**: 정서적 어려움을 겪는 사용자를 위한 상담형 챗봇과 커뮤니티 기반 멘탈케어 서비스
-- **핵심 기술**: `LLM Prompting`, `Chatbot Flow`, `CBT`, `ACT`, `DBT`, `Community`
-- **내 역할 / 특징**: PM / 프론트엔드 역할로 서비스 흐름과 주요 화면 구현에 참여하고, 챗봇 대화 흐름과 프롬프트 요구사항 정리에 기여
-- **링크**: [GitHub](https://github.com/minzai0116/Sound_of_Heart)
-
-## 관심 분야
-
-- 추천 시스템, 랭킹, 검색/리랭킹
-- 사용자 행동 데이터 분석과 지표 설계
-- 데이터 기반 서비스 설계와 API/웹 구현
-- LLM 기반 대화형 추천과 상담형 챗봇
+<table class="project-grid" width="100%">
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/minzai0116/fcoach"><img src="assets/project-fcoach.svg" width="64" alt="FCOACH 서비스 로고"></a><br>
+      <strong><a href="https://github.com/minzai0116/fcoach">FCOACH</a></strong>
+      <p>FC 온라인 경기 분석·대화형 코칭</p>
+      <strong>개인 개발·운영 중</strong><br>
+      <sub>기획 · 데이터 가공 · API·웹</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/minzai0116/Sound_of_Heart"><img src="assets/project-sound.png" width="64" alt="Sound_of_Heart 서비스 로고"></a><br>
+      <strong><a href="https://github.com/minzai0116/Sound_of_Heart">Sound_of_<wbr>Heart</a></strong>
+      <p>상담 챗봇·커뮤니티</p>
+      <strong>팀 최우수상</strong><br>
+      <sub>PM · 상담 흐름 · 화면 구현</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <a href="https://github.com/minzai0116/pro-recsys-finalproject-recsys-06"><img src="assets/project-rmse.svg" width="64" alt="RMSE · Ronaldo Market 텍스트 로고"></a><br>
+      <strong><a href="https://github.com/minzai0116/pro-recsys-finalproject-recsys-06">RMSE</a></strong>
+      <p>대화형 상품 추천</p>
+      <strong>부스트캠프 팀 프로젝트</strong><br>
+      <sub>텍스트 가공 · 프롬프트 · 추천 설계</sub>
+    </td>
+  </tr>
+</table>
 
 ## 기술 스택
 
-- **언어 / 분석**: `Python`, `SQL`, `Pandas`, `NumPy`
-- **머신러닝 / 추천**: `Scikit-learn`, `PyTorch`, `CatBoost`, `LightGBM`, `RecBole`
-- **서비스 구현**: `FastAPI`, `Next.js`, `React`, `SQLite`, `PostgreSQL`, `Redis`
-- **협업 / 배포**: `Git`, `GitHub Actions`, `Docker`, `Vercel`, `GCP`
+<p>
+  <img src="assets/tech-python.svg" height="34" alt="Python">
+  <img src="assets/tech-pandas.svg" height="34" alt="Pandas">
+  <img src="assets/tech-sql.svg" height="34" alt="SQL">
+  <img src="assets/tech-fastapi.svg" height="34" alt="FastAPI">
+  <img src="assets/tech-nextjs.svg" height="34" alt="Next.js">
+  <img src="assets/tech-typescript.svg" height="34" alt="TypeScript">
+</p>
 
-## 연락처
+## 다른 저장소 둘러보기
 
-- GitHub: [github.com/minzai0116](https://github.com/minzai0116)
-- 포트폴리오: [minzai0116.github.io/resume-portfolio/portfolio](https://minzai0116.github.io/resume-portfolio/portfolio/)
-- 이력서: [minzai0116.github.io/resume-portfolio/resume](https://minzai0116.github.io/resume-portfolio/resume/)
+| 분야 | 저장소 |
+| --- | --- |
+| LLM 탐색 | [HonestLLM](https://github.com/minzai0116/HonestLLM) |
+| 추천 시스템 | [영화 추천](https://github.com/minzai0116/pro-recsys-movierecommendation-recsys-06) · [도서 평점 예측](https://github.com/minzai0116/pro-recsys-bookratingprediction-recsys-06) |
+| 데이터 분석·모델링 | [Kaggle 실습 모음](https://github.com/minzai0116/kaggle-practice) · [Kobe 슛 성공 예측](https://github.com/minzai0116/kobe-shot-selection) |
+| 데이터베이스 | [서울 지하철 접근성 DB](https://github.com/minzai0116/seoul-subway-accessibility) |
